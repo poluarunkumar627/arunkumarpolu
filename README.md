@@ -1,1 +1,19 @@
-# MuleSoft Developer Portfolio\n\nStatic HTML, CSS and JavaScript portfolio.\n\n## Before publishing\n- Replace `YOUR-USERNAME` and `YOUR-REPOSITORY` in canonical, robots and sitemap.\n- Replace `ADD-YOUR-EMAIL@example.com` with your professional email.\n- Add LinkedIn, GitHub and resume links when supplied.\n- Confirm each listed technology reflects hands-on experience.\n- Add verified responsibilities and outcomes to the Medicover experience entry.\n- Add B.Tech institution, specialization and graduation year if desired.\n- All current case studies are explicitly demonstration projects, not client/production claims.\n- Connect a form backend if a true contact form is required; current contact CTA uses email.\n- Add your GA4 Measurement ID or GTM container ID before enabling analytics.\n\n## Deploy\nPush the folder contents to a GitHub repository and enable GitHub Pages in repository settings.\n
+# MuleSoft Developer Portfolio
+
+Static HTML, CSS and JavaScript portfolio.
+
+Live site: https://poluarunkumar627.github.io/arunkumarpolu/
+
+## Profile details to complete
+- Replace `ADD-YOUR-EMAIL@example.com` with a professional email.
+- Add LinkedIn, GitHub and resume links when available.
+- Confirm each listed technology reflects hands-on experience.
+- Add verified responsibilities and outcomes to the Medicover experience entry.
+- Add B.Tech institution, specialization and graduation year if desired.
+- All case studies are demonstration projects, not client or production claims.
+
+The contact CTA uses email; connect a form backend only if a true contact form is needed. Analytics are not configured.
+
+## Deployment
+
+The site is published with GitHub Pages from this repository.
