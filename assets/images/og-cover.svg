@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0b1016"/><text x="80" y="180" fill="#63d6b0" font-family="Arial" font-size="25">MULESOFT INTEGRATION DEVELOPER</text><text x="80" y="300" fill="#edf2f5" font-family="Arial" font-size="75">Arunkumar Polu</text><text x="80" y="390" fill="#9be7cd" font-family="Arial" font-size="40">Connecting systems. Enabling flow.</text><text x="80" y="475" fill="#91a0ad" font-family="Arial" font-size="25">2.5+ years of professional experience</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#ad97ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#25487a"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#07111f"/>
+  <circle cx="920" cy="260" r="360" fill="url(#glow)" opacity=".8"/>
+  <path d="M820 115v90m0 85v90m0 85v42" stroke="url(#accent)" stroke-width="3" stroke-dasharray="8 12"/>
+  <g fill="#0c192b" stroke="#70a3ff" stroke-width="2">
+    <rect x="710" y="70" width="220" height="70" rx="15"/>
+    <rect x="675" y="205" width="290" height="80" rx="17"/>
+    <rect x="710" y="350" width="220" height="70" rx="15"/>
+  </g>
+  <g fill="#dbe7fb" font-family="Arial,sans-serif" font-size="21">
+    <text x="755" y="113">EXPERIENCE API</text>
+    <text x="720" y="252">MULESOFT · DATAWEAVE</text>
+    <text x="755" y="393">SYSTEM API</text>
+  </g>
+  <text x="80" y="160" fill="#9dbfff" font-family="Arial,sans-serif" font-size="24" letter-spacing="3">MULESOFT DEVELOPER</text>
+  <text x="80" y="270" fill="#f3f6fc" font-family="Arial,sans-serif" font-size="72" font-weight="700">Arunkumar Polu</text>
+  <text x="80" y="345" fill="url(#accent)" font-family="Arial,sans-serif" font-size="31">API Integration · DataWeave · Anypoint</text>
+  <text x="80" y="430" fill="#9cabc0" font-family="Arial,sans-serif" font-size="23">2.5 years of integration experience</text>
+</svg>
