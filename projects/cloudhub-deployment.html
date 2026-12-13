@@ -1,1 +1,38 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CloudHub Deployment | Arunkumar Polu</title><meta name="description" content="A deployment walkthrough covering packaging, runtime configuration and operational checks."><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/project.css"></head><body><div class="shell"><header class="header"><a class="brand" href="../index.html"><b>AP</b> ARUNKUMAR<span>.DEV</span></a><a class="back" href="../index.html#projects">← Back to projects</a></header><main class="section page"><div class="kicker">DEMONSTRATION PROJECT</div><h1>CloudHub Deployment</h1><p class="deck">A deployment walkthrough covering packaging, runtime configuration and operational checks.</p><div class="notice"><b>Demonstration project</b><span>This is a learning and portfolio example. It is not represented as a Medicover client project or a production deployment.</span></div><section><h2>Business scenario</h2><p>A completed Mule application needs deployment to a managed runtime with environment-specific configuration.</p></section><section><h2>Proposed technical approach</h2><ul><li>Package the Mule application.</li><li>Configure environment-specific properties securely.</li><li>Deploy to a suitable CloudHub environment.</li><li>Verify application status, endpoint and logs.</li></ul></section><section><h2>Components and concepts</h2><p>CloudHub · Runtime Manager · Maven · Monitoring</p></section><section><h2>Architecture flow</h2><div class="flow"><span>Mule project</span><b>→</b><span>Build package</span><b>→</b><span>CloudHub</span><b>→</b><span>Runtime checks</span></div></section><section><h2>Validation and expected outcome</h2><p>Expected result: documented deployment steps and evidence of application health after completing the exercise.</p><p>No performance or business outcome is claimed until the demonstration is implemented, tested and measured.</p></section><a class="btn primary" href="../index.html#projects">Back to all projects ↗</a></main><footer><a class="brand" href="../index.html"><b>AP</b> ARUNKUMAR<span>.DEV</span></a><small>© 2026 Arunkumar Polu</small><a href="../index.html#top">BACK TO TOP ↑</a></footer></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudHub Deployment &amp; Monitoring | Arunkumar Polu</title>
+  <meta name="description" content="An independent CloudHub deployment walkthrough covering packaging, environment configuration, and runtime health checks.">
+  <link rel="canonical" href="https://poluarunkumar627.github.io/arunkumarpolu/projects/cloudhub-deployment.html">
+  <meta property="og:title" content="CloudHub Deployment &amp; Monitoring | Arunkumar Polu">
+  <meta property="og:description" content="A clearly labeled CloudHub deployment and monitoring demonstration plan.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://poluarunkumar627.github.io/arunkumarpolu/projects/cloudhub-deployment.html">
+  <meta property="og:image" content="https://poluarunkumar627.github.io/arunkumarpolu/assets/images/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header"><a class="brand" href="../index.html" aria-label="Arunkumar Polu, home"><span class="brand-mark" aria-hidden="true">AP</span><span>ARUNKUMAR<span class="brand-accent">.DEV</span></span></a><a class="header-cta" href="../index.html#projects">All demonstrations <span aria-hidden="true">↗</span></a></header>
+    <main class="project-page" id="main"><div class="section-wrap">
+      <div class="project-hero"><a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> Back to demonstrations</a><p class="project-kicker">DEMO 07 / DELIVERY &amp; OPERATIONS</p><h1>CloudHub Deployment &amp; Monitoring</h1><p class="project-deck">A deployment walkthrough for packaging a Mule application, configuring an environment, and checking runtime health.</p><p class="demo-notice"><strong>Independent demonstration plan.</strong> No application has been deployed for this case study. Runtime status, monitoring data, and performance outcomes are not claimed.</p></div>
+      <div class="project-body"><div class="case-content">
+        <section><h2>Overview</h2><p>Document a repeatable deployment path from a build artifact to a managed CloudHub runtime, with environment-specific configuration and post-deployment checks.</p></section>
+        <section><h2>Business problem</h2><p>A completed integration needs a consistent release process that avoids hard-coded environment values and makes application health observable after deployment.</p></section>
+        <section><h2>Technical solution</h2><p>Outline packaging, secure configuration, Runtime Manager deployment, and basic endpoint and log checks. Secrets belong in protected configuration, never in the repository.</p></section>
+        <section><h2>Architecture overview</h2><div class="case-flow" aria-label="Deployment flow"><span>Mule project</span><b aria-hidden="true">→</b><span>Maven package</span><b aria-hidden="true">→</b><span>CloudHub</span><b aria-hidden="true">→</b><span>Health checks</span></div></section>
+        <section><h2>Implementation approach</h2><ul><li>Build and identify the deployable artifact and runtime compatibility.</li><li>Separate environment properties and protect credentials.</li><li>Deploy to a non-production environment using Runtime Manager.</li><li>Verify application state, endpoint response, and relevant logs.</li></ul></section>
+        <section><h2>Developer responsibilities</h2><p>For this exercise: document packaging and configuration steps, identify secret boundaries, and define post-deployment checks. It is not a claim of a completed production deployment.</p></section>
+        <section><h2>Outcome &amp; validation status</h2><p class="outcome-callout"><strong>Status:</strong> deployment walkthrough only. No runtime was provisioned, and no availability or performance metric is claimed.</p></section>
+      </div><aside class="case-aside" aria-label="Demonstration details"><h2>Demo brief</h2><dl><dt>Project type</dt><dd>Independent deployment demo</dd><dt>Candidate-confirmed tools</dt><dd>CloudHub, Runtime Manager</dd><dt>Proposed build tool</dt><dd>Maven (confirm experience)</dd><dt>Credentials</dt><dd>Never committed</dd></dl></aside></div>
+    </div></main>
+    <footer class="site-footer"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AP</span><span>ARUNKUMAR<span class="brand-accent">.DEV</span></span></a><p>Independent MuleSoft demonstration</p><a href="#main">BACK TO TOP ↑</a></footer>
+  </div>
+</body>
+</html>

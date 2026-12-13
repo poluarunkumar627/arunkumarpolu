@@ -1,1 +1,38 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Error Handling & Exception Management | Arunkumar Polu</title><meta name="description" content="A sample pattern for handling application, validation and connectivity errors in Mule flows."><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/project.css"></head><body><div class="shell"><header class="header"><a class="brand" href="../index.html"><b>AP</b> ARUNKUMAR<span>.DEV</span></a><a class="back" href="../index.html#projects">← Back to projects</a></header><main class="section page"><div class="kicker">DEMONSTRATION PROJECT</div><h1>Error Handling & Exception Management</h1><p class="deck">A sample pattern for handling application, validation and connectivity errors in Mule flows.</p><div class="notice"><b>Demonstration project</b><span>This is a learning and portfolio example. It is not represented as a Medicover client project or a production deployment.</span></div><section><h2>Business scenario</h2><p>An integration flow needs consistent responses when requests are invalid or a downstream service is unavailable.</p></section><section><h2>Proposed technical approach</h2><ul><li>Identify and classify expected error conditions.</li><li>Use suitable error handlers and Try scopes.</li><li>Return consistent error payloads and status codes.</li><li>Log diagnostics without exposing secrets or sensitive data.</li><li>Test handled and unhandled failures.</li></ul></section><section><h2>Components and concepts</h2><p>On Error Continue · On Error Propagate · Try scope · Logging</p></section><section><h2>Architecture flow</h2><div class="flow"><span>Request</span><b>→</b><span>Mule flow</span><b>→</b><span>Error handler</span><b>→</b><span>Consistent response</span></div></section><section><h2>Validation and expected outcome</h2><p>Expected result: predictable failure behaviour and useful diagnostic logs without exposing sensitive information.</p><p>No performance or business outcome is claimed until the demonstration is implemented, tested and measured.</p></section><a class="btn primary" href="../index.html#projects">Back to all projects ↗</a></main><footer><a class="brand" href="../index.html"><b>AP</b> ARUNKUMAR<span>.DEV</span></a><small>© 2026 Arunkumar Polu</small><a href="../index.html#top">BACK TO TOP ↑</a></footer></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Error Handling &amp; Exception Management | Arunkumar Polu</title>
+  <meta name="description" content="An independent MuleSoft error-handling demonstration plan for validation, connectivity failures, and safe diagnostic logging.">
+  <link rel="canonical" href="https://poluarunkumar627.github.io/arunkumarpolu/projects/error-handling.html">
+  <meta property="og:title" content="Error Handling &amp; Exception Management | Arunkumar Polu">
+  <meta property="og:description" content="A clearly labeled error-handling demonstration plan.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://poluarunkumar627.github.io/arunkumarpolu/projects/error-handling.html">
+  <meta property="og:image" content="https://poluarunkumar627.github.io/arunkumarpolu/assets/images/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header"><a class="brand" href="../index.html" aria-label="Arunkumar Polu, home"><span class="brand-mark" aria-hidden="true">AP</span><span>ARUNKUMAR<span class="brand-accent">.DEV</span></span></a><a class="header-cta" href="../index.html#projects">All demonstrations <span aria-hidden="true">↗</span></a></header>
+    <main class="project-page" id="main"><div class="section-wrap">
+      <div class="project-hero"><a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> Back to demonstrations</a><p class="project-kicker">DEMO 06 / RELIABILITY</p><h1>Error Handling &amp; Exception Management</h1><p class="project-deck">A walkthrough for predictable failure responses, useful diagnostics, and safe handling of sensitive information.</p><p class="demo-notice"><strong>Independent demonstration plan.</strong> Error paths are described for learning purposes and have not been executed in a Mule application. No production results are claimed.</p></div>
+      <div class="project-body"><div class="case-content">
+        <section><h2>Overview</h2><p>Classify expected validation and connectivity failures, decide where they should be handled, and keep client responses separate from internal diagnostic details.</p></section>
+        <section><h2>Business problem</h2><p>Inconsistent errors make it difficult for consumers to respond safely and for maintainers to diagnose integration issues.</p></section>
+        <section><h2>Technical solution</h2><p>Define stable client-facing error codes and payloads, use appropriate flow-level error handling, and log only the minimum operational context needed for troubleshooting. Never expose credentials, tokens, patient data, or sensitive payloads.</p></section>
+        <section><h2>Architecture overview</h2><div class="case-flow" aria-label="Error handling flow"><span>Request</span><b aria-hidden="true">→</b><span>Mule flow</span><b aria-hidden="true">→</b><span>Error classification</span><b aria-hidden="true">→</b><span>Safe response</span></div></section>
+        <section><h2>Implementation approach</h2><ul><li>List expected validation, connectivity, and unexpected errors.</li><li>Choose whether each failure should be handled or propagated.</li><li>Map known failures to consistent status codes and response fields.</li><li>Define redacted logs and test handled and unhandled paths.</li></ul></section>
+        <section><h2>Developer responsibilities</h2><p>For this exercise: create an error taxonomy, outline response mapping, and identify logging fields that must be omitted or redacted. These are demonstration tasks, not employer-specific claims.</p></section>
+        <section><h2>Outcome &amp; validation status</h2><p class="outcome-callout"><strong>Status:</strong> design walkthrough. Expected validation covers handled and propagated errors, consistent responses, and absence of sensitive values in logs; no tests have been run.</p></section>
+      </div><aside class="case-aside" aria-label="Demonstration details"><h2>Demo brief</h2><dl><dt>Project type</dt><dd>Independent reliability demo</dd><dt>Concepts</dt><dd>Validation, error handlers, redaction</dd><dt>Candidate-confirmed focus</dt><dd>Error handling and troubleshooting</dd><dt>Sensitive data</dt><dd>Never use in examples</dd></dl></aside></div>
+    </div></main>
+    <footer class="site-footer"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AP</span><span>ARUNKUMAR<span class="brand-accent">.DEV</span></span></a><p>Independent MuleSoft demonstration</p><a href="#main">BACK TO TOP ↑</a></footer>
+  </div>
+</body>
+</html>
